@@ -1,0 +1,3 @@
+La parte del reconocimiento esta funcionando, aunque seguramente necesite mejoras.
+
+... Cooking documentation ...
